@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Языковой портал — школа иностранных языков</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__row">
+        <a class="logo" href="index.html">Языковой портал</a>
+        <nav class="nav">
+          <a href="index.html">Главная</a>
+          <a href="courses.html">Курсы</a>
+          <a href="signup.html" class="btn btn--small">Записаться</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <h1>Говорите с миром на его языке</h1>
+        <a href="signup.html" class="btn btn--cta"
+          >Записаться на бесплатный урок</a
+        >
+      </section>
+      <section class="advantages">
+        <div class="container">
+          <h2>Преимущества компании</h2>
+          <div class="advantages__grid">
+            <article class="card">
+              <span class="card__num">1</span>
+              <h3>Квалифицированные педагоги</h3>
+              <p>
+                Все преподаватели — дипломированные лингвисты с опытом от 5 лет
+                и стажировкой за рубежом. 9 из 10 учеников сдают экзамен с
+                первого раза.
+              </p>
+            </article>
+            <article class="card">
+              <span class="card__num">2</span>
+              <h3>Гибкий график</h3>
+              <p>
+                Утренние, вечерние и выходные группы; урок можно перенести за 2
+                часа до начала без потери оплаты.
+              </p>
+            </article>
+            <article class="card">
+              <span class="card__num">3</span>
+              <h3>Без скрытых платежей</h3>
+              <p>
+                Цена в договоре — финальная: учебники и первый пробный урок уже
+                включены, доплат за пересдачу нет.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="reviews">
+        <div class="container">
+          <h2>Отзывы наших учеников</h2>
+          <div class="slider">
+            <button
+              class="slider__btn slider__btn--prev"
+              type="button"
+              aria-label="Назад"
+            >
+              ‹
+            </button>
+            <div class="slider__track">
+              <article class="review">
+                <span class="review__avatar">А</span>
+                <div>
+                  <h3>Анна, английский B1 → B2</h3>
+                  <p>
+                    Очень хорошо обучают: за 4 месяца разговорилась так, что
+                    спокойно прошла собеседование в международную компанию.
+                    Преподаватель разбирает ошибки до тех пор, пока не станет
+                    понятно.
+                  </p>
+                </div>
+              </article>
+              <article class="review">
+                <span class="review__avatar">В</span>
+                <div>
+                  <h3>Витя, немецкий с нуля</h3>
+                  <p>
+                    Обучают лучше, чем где-либо: за 6 месяцев дошёл до A2 и
+                    поехал в Берлин без переводчика. Грамматику объясняют на
+                    живых примерах, а не зубрёжкой.
+                  </p>
+                </div>
+              </article>
+              <article class="review">
+                <span class="review__avatar">С</span>
+                <div>
+                  <h3>Саша, испанский A2</h3>
+                  <p>
+                    Хорошие преподаватели — терпеливые и с юмором. Через 3
+                    месяца уже смотрела сериалы в оригинале и понимала шутки. Ни
+                    разу не пожалела, что записалась.
+                  </p>
+                </div>
+              </article>
+            </div>
+            <button
+              class="slider__btn slider__btn--next"
+              type="button"
+              aria-label="Вперёд"
+            >
+              ›
+            </button>
+            <div class="slider__dots">
+              <button
+                type="button"
+                class="dot is-active"
+                aria-label="Отзыв 1"
+              ></button>
+              <button type="button" class="dot" aria-label="Отзыв 2"></button>
+              <button type="button" class="dot" aria-label="Отзыв 3"></button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <address>
+        ул. Лесная, 12 · +7(495)-120-30-40 · hello@langportal.ru
+      </address>
+    </footer>
+    <script src="js/slider.js"></script>
+  </body>
+</html>
