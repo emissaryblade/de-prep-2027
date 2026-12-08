@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    ы
+    <title>Курсы — Языковой портал</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__row">
+        <a class="logo" href="index.html">Языковой портал</a>
+        <button
+          class="burger"
+          type="button"
+          aria-label="Открыть меню"
+          aria-expanded="false"
+          aria-controls="nav"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="nav" id="nav">
+          <a href="index.html">Главная</a>
+          <a href="courses.html" aria-current="page">Курсы</a>
+          <a href="signup.html" class="btn btn--small">Записаться</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-head">
+        <div class="container">
+          <h1>Курсы</h1>
+          <p class="muted">Выберите язык и формат занятий</p>
+        </div>
+      </section>
+
+      <section class="courses-section">
+        <div class="container courses">
+          <article class="course-card">
+            <img
+              src="img/english.jpg"
+              alt="Занятие английским в группе"
+              width="400"
+              height="240"
+            />
+            <div class="course-card__body">
+              <h3>Английский · Общий</h3>
+              <p class="course-card__price">от 6 900 ₽ / мес</p>
+              <p>
+                Группы 6–8 человек, 2 занятия в неделю, квалифицированные
+                педагоги с опытом за рубежом.
+              </p>
+              <a href="signup.html" class="btn btn--small">Записаться</a>
+            </div>
+          </article>
+          <article class="course-card">
+            <img
+              src="img/german.jpg"
+              alt="Занятие немецким в группе"
+              width="400"
+              height="240"
+            />
+            <div class="course-card__body">
+              <h3>Немецкий · Общий</h3>
+              <p class="course-card__price">от 6 900 ₽ / мес</p>
+              <p>
+                Группы 6–8 человек, 2 занятия в неделю, квалифицированные
+                педагоги с опытом за рубежом.
+              </p>
+              <a href="signup.html" class="btn btn--small">Записаться</a>
+            </div>
+          </article>
+          <article class="course-card">
+            <img
+              src="img/french.jpg"
+              alt="Занятие французским в группе"
+              width="400"
+              height="240"
+            />
+            <div class="course-card__body">
+              <h3>Французский · Общий</h3>
+              <p class="course-card__price">от 6 900 ₽ / мес</p>
+              <p>
+                Группы 6–8 человек, 2 занятия в неделю, квалифицированные
+                педагоги с опытом за рубежом.
+              </p>
+              <a href="signup.html" class="btn btn--small">Записаться</a>
+            </div>
+          </article>
+          <article class="course-card">
+            <img
+              src="img/spanish.jpg"
+              alt="Занятие испанским в группе"
+              width="400"
+              height="240"
+            />
+            <div class="course-card__body">
+              <h3>Испанский · Общий</h3>
+              <p class="course-card__price">от 6 900 ₽ / мес</p>
+              <p>
+                Группы 6–8 человек, 2 занятия в неделю, квалифицированные
+                педагоги с опытом за рубежом.
+              </p>
+              <a href="signup.html" class="btn btn--small">Записаться</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="calc">
+        <div class="container">
+          <h2>Калькулятор примерной стоимости</h2>
+          <div class="calc__box">
+            <form class="calc__form" id="calc" action="#">
+              <fieldset>
+                <legend>Продолжительность занятия</legend>
+                <label
+                  ><input type="radio" name="duration" value="45" /> 45
+                  мин</label
+                >
+                <label
+                  ><input type="radio" name="duration" value="60" checked /> 60
+                  мин</label
+                >
+                <label
+                  ><input type="radio" name="duration" value="90" /> 90
+                  мин</label
+                >
+              </fieldset>
+              <label class="calc__field"
+                >Количество занятий в неделю
+                <input type="number" name="lessons" min="1" max="7" value="2" />
+              </label>
+              <fieldset>
+                <legend>Тариф</legend>
+                <label
+                  ><input type="radio" name="tariff" value="standard" checked />
+                  Стандарт</label
+                >
+                <label
+                  ><input type="radio" name="tariff" value="comfort" />
+                  Комфортный</label
+                >
+                <label
+                  ><input
+                    type="radio"
+                    name="tariff"
+                    value="individual"
+                  />ивидуальный</label
+                >
+              </fieldset>
+            </form>
+            <div class="calc__result">
+              <p class="muted">Примерная стоимость</p>
+              <p class="calc__sum" id="calc-sum">14 400 ₽</p>
+              <a href="signup.html" class="btn">Записаться на курс</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <address>
+          ул. Лесная, 12 · <a href="tel:+74951203040">+7(495)-120-30-40</a> ·
+          <a href="mailto:hello@langportal.ru">hello@langportal.ru</a>
+        </address>
+      </div>
+    </footer>
+    <script src="js/menu.js"></script>
+  </body>
+</html>
+Инд
